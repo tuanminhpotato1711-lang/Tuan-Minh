@@ -1,0 +1,30 @@
+[
+  {
+    "email": "hngo0131@gmail.com",
+    "date": "13/12/2025",
+    "category": "Tin tức",
+    "year": 2025,
+    "top_news": {
+      "title": "Chuyển đổi số bùng nổ trong giáo dục Việt Nam",
+      "summary": "Nhiều trường học áp dụng AI, dữ liệu lớn để nâng cao chất lượng giảng dạy.",
+      "top_link": "https://vnexpress.net/..."
+    },
+    "news_list": [
+      {
+        "title": "Diện mạo hiện đại của nhà ga T2 Nội Bài sau mở rộng",
+        "summary": "Hà NộiSau mở rộng với mức đầu tư gần 5.000 tỷ đồng, nhà ga T2 Nội Bài được lắp hệ thống soi chiếu hiện đại, bố trí quầy ký gửi hành lý tự động, giúp hành khách rút ngắn thời gian làm thủ tục.",
+        "link": "https://vnexpress.net/dien-mao-hien-dai-cua-nha-ga-t2-noi-bai-sau-mo-rong-4992780.html"
+      },
+      {
+        "title": "Hà Nội bắt đầu vận hành Trung tâm điều khiển giao thông",
+        "summary": "Trung tâm điều khiển giao thông Hà Nội chính thức vận hành từ sáng 13/12, kiểm soát 1.837 camera AI, phục vụ giám sát, xử lý vi phạm và điều hành tín hiệu giao thông. ",
+        "link": "https://vnexpress.net/thiet-ke-hai-cau-di-bo-tao-diem-nhan-moi-ben-song-sai-gon-4993389.html"
+      },
+      {
+        "title": "Thiết kế hai cầu đi bộ tạo điểm nhấn mới bên sông Sài Gòn",
+        "summary": "Hai cầu đi bộ nối phố Nguyễn Huệ và Thái Văn Lung sang bến Bạch Đằng được thiết kế hiện đại, thẩm mỹ, kỳ vọng góp phần làm đẹp không gian đô thị ven sông Sài Gòn",
+        "link": "https://vnexpress.net/thiet-ke-hai-cau-di-bo-tao-diem-nhan-moi-ben-song-sai-gon-4993389.html"
+      }
+    ]
+  }
+]
